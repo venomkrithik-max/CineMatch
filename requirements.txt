@@ -3,6 +3,15 @@ numpy
 matplotlib
 seaborn
 scikit-learn
+scikit-surprise
+streamlit
+requests
+scipy
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
 streamlit
 requests
 scipy
